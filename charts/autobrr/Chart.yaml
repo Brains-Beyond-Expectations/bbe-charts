@@ -3,7 +3,7 @@ name: autobrr
 description: Modern, easy to use download automation for torrents and usenet.
 type: application
 version: 0.3.9
-appVersion: v1.91.1
+appVersion: v1.92.0
 keywords:
   - autobrr
   - torrent
