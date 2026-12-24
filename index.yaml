@@ -1487,6 +1487,25 @@ entries:
     version: 0.1.0
   prowlarr:
   - apiVersion: v2
+    appVersion: 3.2.1
+    created: "2026-12-24T00:15:07.087787363Z"
+    description: Prowlarr is an indexer manager/proxy built on the popular *arr .net/reactjs
+      base stack to integrate with your various PVR apps.
+    digest: eb3a5da2f6ca1c138c647334f65f8109744257c32880d8831a96e9ed47fe4323
+    home: https://brains-beyond-expectations.github.io/bbe-charts
+    icon: https://avatars.githubusercontent.com/u/73049443
+    keywords:
+    - prowlarr
+    - indexer
+    - proxy
+    name: prowlarr
+    sources:
+    - https://github.com/Prowlarr/Prowlarr
+    type: application
+    urls:
+    - https://github.com/Brains-Beyond-Expectations/bbe-charts/releases/download/prowlarr-0.3.5/prowlarr-0.3.5.tgz
+    version: 0.3.5
+  - apiVersion: v2
     appVersion: 3.1.0
     created: "2026-11-27T12:12:01.468304577Z"
     description: Prowlarr is an indexer manager/proxy built on the popular *arr .net/reactjs
@@ -2592,4 +2611,4 @@ entries:
     urls:
     - https://github.com/Brains-Beyond-Expectations/bbe-charts/releases/download/sonarr-0.1.0/sonarr-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-14T13:29:19.751851861Z"
+generated: "2026-12-24T00:15:07.086549048Z"
