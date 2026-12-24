@@ -1988,6 +1988,29 @@ entries:
     version: 0.0.1
   radarr:
   - apiVersion: v2
+    appVersion: 7.1.2
+    created: "2026-12-24T00:20:09.232749576Z"
+    description: Radarr is a movie collection manager for Usenet and BitTorrent users.
+      It can monitor multiple RSS feeds for new movies and will interface with clients
+      and indexers to grab, sort, and rename them.
+    digest: 1440e5bad148dbc0757f8b4e4ca00748edeb0b5bb5c078ebedd7bfc294ec8b43
+    home: https://brains-beyond-expectations.github.io/bbe-charts
+    icon: https://avatars.githubusercontent.com/u/25025331
+    keywords:
+    - radarr
+    - films
+    - pvr
+    - usenet
+    - bittorrent
+    - rss
+    name: radarr
+    sources:
+    - https://github.com/Radarr/Radarr
+    type: application
+    urls:
+    - https://github.com/Brains-Beyond-Expectations/bbe-charts/releases/download/radarr-0.3.3/radarr-0.3.3.tgz
+    version: 0.3.3
+  - apiVersion: v2
     appVersion: 7.0.3
     created: "2026-11-16T14:47:07.260190638Z"
     description: Radarr is a movie collection manager for Usenet and BitTorrent users.
@@ -2629,4 +2652,4 @@ entries:
     urls:
     - https://github.com/Brains-Beyond-Expectations/bbe-charts/releases/download/sonarr-0.1.0/sonarr-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-24T00:17:22.521549505Z"
+generated: "2026-12-24T00:20:09.231859289Z"
