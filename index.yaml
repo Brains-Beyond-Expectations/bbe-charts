@@ -1867,6 +1867,26 @@ entries:
     version: 0.1.0
   qbittorrent:
   - apiVersion: v2
+    appVersion: 5.3.2
+    created: "2026-12-31T00:23:10.442273344Z"
+    description: qBittorrent is a BitTorrent client programmed in C++ / Qt that uses
+      libtorrent
+    digest: 8c824befa30b43c2569227014ad6957a2a52607c0247c0908d31df5e7d951717
+    home: https://brains-beyond-expectations.github.io/bbe-charts
+    icon: https://avatars.githubusercontent.com/u/2131270
+    keywords:
+    - qbittorrent
+    - torrent
+    - bittorrent
+    - download
+    name: qbittorrent
+    sources:
+    - https://github.com/qbittorrent/qbittorrent
+    type: application
+    urls:
+    - https://github.com/Brains-Beyond-Expectations/bbe-charts/releases/download/qbittorrent-0.0.7/qbittorrent-0.0.7.tgz
+    version: 0.0.7
+  - apiVersion: v2
     appVersion: 5.3.1
     created: "2026-11-27T12:02:51.453531297Z"
     description: qBittorrent is a BitTorrent client programmed in C++ / Qt that uses
@@ -2652,4 +2672,4 @@ entries:
     urls:
     - https://github.com/Brains-Beyond-Expectations/bbe-charts/releases/download/sonarr-0.1.0/sonarr-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-24T00:20:09.231859289Z"
+generated: "2026-12-31T00:23:10.441118209Z"
