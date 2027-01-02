@@ -24,7 +24,7 @@ jobs:
           cp .github/placeholder-release-drafter.yaml .github/validate-release-drafter.yaml
           sed -i "s/\[PLACEHOLDER\]/validate/g" .github/validate-release-drafter.yaml
       - name: Autolabeler
-        uses: release-drafter/release-drafter/autolabeler@v7
+        uses: release-drafter/release-drafter/autolabeler@v8
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
