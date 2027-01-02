@@ -2,6 +2,26 @@ apiVersion: v1
 entries:
   autobrr:
   - apiVersion: v2
+    appVersion: v1.95.0
+    created: "2027-01-02T17:10:22.452327369Z"
+    description: Modern, easy to use download automation for torrents and usenet.
+    digest: 587a8bbc8e1658849e8f31fb13a9c9a476845912b42a7fede682f9b73e42f17f
+    home: https://brains-beyond-expectations.github.io/bbe-charts
+    icon: https://avatars.githubusercontent.com/u/88781313
+    keywords:
+    - autobrr
+    - torrent
+    - usenet
+    - automation
+    - download
+    name: autobrr
+    sources:
+    - https://github.com/autobrr/autobrr
+    type: application
+    urls:
+    - https://github.com/Brains-Beyond-Expectations/bbe-charts/releases/download/autobrr-0.3.11/autobrr-0.3.11.tgz
+    version: 0.3.11
+  - apiVersion: v2
     appVersion: v1.92.0
     created: "2026-12-04T11:16:36.9033217Z"
     description: Modern, easy to use download automation for torrents and usenet.
@@ -2672,4 +2692,4 @@ entries:
     urls:
     - https://github.com/Brains-Beyond-Expectations/bbe-charts/releases/download/sonarr-0.1.0/sonarr-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-31T00:23:10.441118209Z"
+generated: "2027-01-02T17:10:22.451502324Z"
